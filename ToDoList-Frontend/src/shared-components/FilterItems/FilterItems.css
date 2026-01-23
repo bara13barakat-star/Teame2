@@ -1,0 +1,12 @@
+.item{
+    border-radius: 500px;
+    background-color: white!important;
+    padding: 8px 24px;
+    color:#64748B;
+    cursor: pointer;
+    height: 42px!important;
+}
+.active{
+    background-color: var(--primary-blue-darked)!important;
+    color: white;
+}

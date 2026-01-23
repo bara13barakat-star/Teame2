@@ -1,0 +1,15 @@
+.bg-dark-primary{
+    background-color: var(--primary-blue-darked);
+}
+button,button:focus,button:visited{
+    border: none!important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+@media (min-width:992px) {
+    nav{
+        display: none !important;
+    }
+    
+}

@@ -1,0 +1,32 @@
+.btn-primary-dark {
+  background-color: var(--primary-blue);
+
+
+  border: none;
+  font-size: 18px;
+  transition-duration: 0.5s;
+}
+
+.fs-22{
+    font-size: 22px;
+}
+.wide-card-btn {
+  width: 75px;
+  height: 38px;
+  border-radius: 160px!important;
+
+}
+.btn-primary-dark:hover {
+  background-color: var(--primary-blue-darked);
+}
+.bounce{
+    transition-duration: .5s;
+}
+.bounce:hover{
+    transform: scale(1.01);
+
+}
+.card{
+  border-radius: 16px;
+  border :none
+}

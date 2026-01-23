@@ -1,0 +1,245 @@
+
+.login-page-container {
+  min-height: 100vh;
+  display: flex;
+  direction: rtl; 
+  background-color: var(--card-white);
+}
+
+.login-split-view {
+  display: flex;
+  width: 100%;
+}
+
+.login-blue-banner {
+  flex: 1.2;
+  background-color: var(--primary-blue);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 40px;
+}
+
+.shield-box {
+  background: rgba(255, 255, 255, 0.1);
+  width: 120px;
+  height: 120px;
+  border-radius: 30px;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+   margin: 0 auto 30px; 
+  font-size: 50px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+.shield-box svg {
+  display: block;
+  margin: 0;
+}
+
+.banner-inner-content h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.banner-inner-content p {
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 350px;
+  opacity: 0.9;
+}
+
+.login-form-area {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  background-color: var(--card-white);
+}
+
+.login-content-wrapper {
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.top-key-icon-box {
+  background-color: var(--input-bg); 
+  color: var(--primary-blue);
+  width: 55px;
+  height: 55px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 15px;
+  font-size: 20px;
+}
+
+.login-input-group {
+  margin-bottom: 20px;
+  text-align: right;
+}
+
+.login-input-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--text-dark);
+  font-size: 14px;
+}
+
+.login-input-field {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.login-input-field input {
+  width: 100%;
+  padding: 12px 45px;
+  border: 1px solid var(--input-border);
+  border-radius: 10px;
+  background-color: var(--input-bg);
+  color: var(--text-dark);
+  outline: none;
+  transition: 0.3s;
+}
+
+.login-input-field input:focus {
+  border-color: var(--primary-blue);
+  background-color: white;
+}
+
+.field-icon {
+  position: absolute;
+  right: 15px;
+  color: var(--text-gray);
+}
+
+.password-toggle {
+  position: absolute;
+  left: 15px;
+  cursor: pointer;
+  color: var(--text-gray);
+}
+
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.remember-me-label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--text-gray);
+  cursor: pointer;
+}
+
+.forgot-pass-link {
+  color: var(--primary-blue);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-action-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: var(--primary-blue);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.login-action-btn:hover {
+  background-color: var(--secondary-blue); 
+  transform: translateY(-2px);
+}
+
+.go-to-signup {
+  margin-top: 25px;
+  font-size: 14px;
+  color: var(--text-gray);
+}
+
+.go-to-signup span {
+  color: var(--primary-blue);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.social-login-divider {
+  margin: 25px 0;
+  position: relative;
+  text-align: center;
+}
+
+.social-login-divider::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-color: var(--input-border);
+  z-index: 1;
+}
+
+.social-login-divider span {
+  background-color: var(--card-white);
+  padding: 0 15px;
+  color: var(--text-gray);
+  font-size: 13px;
+  position: relative;
+  z-index: 2;
+}
+
+.social-login-buttons {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.social-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid var(--input-border);
+  border-radius: 12px;
+  background-color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  color: var(--text-dark);
+}
+
+.social-btn:hover {
+  background-color: var(--input-bg);
+  border-color: var(--text-gray);
+}
+
+.social-btn svg {
+  font-size: 20px;
+}
+
+@media (max-width: 992px) {
+  .login-blue-banner {
+    display: none;
+  }
+}
+

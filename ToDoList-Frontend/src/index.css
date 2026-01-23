@@ -1,0 +1,43 @@
+:root {
+  --primary-blue: #1A3673; 
+  --primary-blue-darked:#152B5C;  
+  --accent-blue: #2563eb;     
+  --secondary-blue: #3b82f6;  
+  --dark-blue:#0F172A;
+  --bg-light: #f8f9fa;
+  --card-white: #ffffff;
+  --text-dark: #1f2937;
+  --text-gray: #6b7280;
+  --link-blue: #3b82f6;
+  --input-bg: #f9fafb;
+  --bg-page:#F8FAFC;
+  --input-border: #e5e7eb;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+  line-height: 1.6;
+  font-weight: 400;
+  direction: rtl; 
+}
+
+* {
+  box-sizing: border-box; 
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-light); 
+  color: var(--text-dark);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+button, a, input {
+  font-family: inherit; 
+}
+
+a {
+  text-decoration: none;
+  color: var(--link-blue);
+}
+
