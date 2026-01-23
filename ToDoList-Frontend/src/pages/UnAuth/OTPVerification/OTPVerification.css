@@ -1,0 +1,116 @@
+
+.otp-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: var(--bg-light);
+  direction: rtl;
+}
+
+.otp-card {
+  background: var(--card-white);
+  padding: 40px;
+  border-radius: 30px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+}
+
+.otp-icon-wrapper {
+  background-color: #EEF2FF;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 25px;
+  color: var(--secondary-blue);
+  font-size: 35px;
+}
+
+.otp-inputs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 30px 0;
+  direction: ltr; 
+}
+
+.otp-field {
+  width: 55px;
+  height: 65px;
+  border-radius: 12px;
+  border: 1px solid var(--input-border);
+  background-color: var(--input-bg);
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--text-dark);
+  transition: 0.3s;
+}
+
+.otp-field:focus {
+  border-color: var(--secondary-blue);
+  background-color: white;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1);
+  outline: none;
+}
+
+.otp-submit-btn {
+  width: 100%;
+  padding: 15px;
+  background-color: var(--secondary-blue);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  transition: 0.3s;
+}
+
+.otp-submit-btn:hover {
+  background-color: var(--accent-blue);
+}
+
+.otp-timer-section {
+  margin-top: 20px;
+  font-size: 13px;
+  color: var(--text-gray);
+}
+
+.otp-timer-section span {
+  color: var(--secondary-blue);
+  font-weight: bold;
+}
+
+.resend-link {
+  background: none;
+  border: none;
+  color: var(--secondary-blue);
+  cursor: pointer;
+  font-size: 13px;
+  margin-top: 5px;
+  text-decoration: underline;
+}
+
+.otp-support {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid var(--input-border);
+  font-size: 13px;
+  color: var(--text-gray);
+}
+
+.support-link {
+  color: var(--secondary-blue);
+  cursor: pointer;
+  font-weight: 600;
+}

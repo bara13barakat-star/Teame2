@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ToDoList", "ToDoList.csproj", "{85AAAF52-D84B-4C36-8214-40AB815F678B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ToDoList.Core", "..\ToDoList.Core\ToDoList.Core.csproj", "{E3E710EA-1BE1-4D27-973D-52F9E740347C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ToDoList.EF", "..\ToDoList.EF\ToDoList.EF.csproj", "{06BFCE56-0ACB-475E-BD07-2B69EBC13CF5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{85AAAF52-D84B-4C36-8214-40AB815F678B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{85AAAF52-D84B-4C36-8214-40AB815F678B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{85AAAF52-D84B-4C36-8214-40AB815F678B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{85AAAF52-D84B-4C36-8214-40AB815F678B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E3E710EA-1BE1-4D27-973D-52F9E740347C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E3E710EA-1BE1-4D27-973D-52F9E740347C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E3E710EA-1BE1-4D27-973D-52F9E740347C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E3E710EA-1BE1-4D27-973D-52F9E740347C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{06BFCE56-0ACB-475E-BD07-2B69EBC13CF5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{06BFCE56-0ACB-475E-BD07-2B69EBC13CF5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{06BFCE56-0ACB-475E-BD07-2B69EBC13CF5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{06BFCE56-0ACB-475E-BD07-2B69EBC13CF5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

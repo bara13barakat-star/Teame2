@@ -1,0 +1,15 @@
+.bg-white{
+    background-color: white!important;
+}
+.card-text{
+    font-size: 36px;
+    font-weight: 500;
+}
+.card-container{
+    border-radius: 16px;
+    height: 130px;
+    transition-duration: .5s;
+}
+.card-container:hover{
+    transform: scale(1.1);
+}

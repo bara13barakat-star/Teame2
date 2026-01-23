@@ -1,0 +1,29 @@
+.sidebar-container{
+    width: 280px;
+    background-color: var(--primary-blue);
+    transition-duration: .5s;
+}
+
+.container{
+    background-color: var(--bg-page);
+}
+h1{
+    font-weight: 500;
+    font-size: 48px;
+}
+.btn-primary-blue{
+    background-color: var(--primary-blue);
+    height: 60px;
+    border-radius: 16px;
+    padding: 18px 32px;
+    border: none;
+    font-size: 18px;
+    transition-duration: .5s;
+}
+.btn-primary-blue:hover{
+    background-color:var(--primary-blue-darked) ;
+}
+.dashboard-container{
+        max-width:   85%;
+  
+}
